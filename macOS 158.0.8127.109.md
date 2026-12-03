@@ -1,4 +1,4 @@
-# Windows 158.0.8127.108
+# macOS 158.0.8127.109
 
 **Actor login observation start delay**
 
@@ -181,14 +181,6 @@ Configures the guest URL loaded into the Gemini Enterprise in Chrome (GEiC) side
 When enabled, the Glic actor types text one key at a time with a short delay between keystrokes. When disabled, it dispatches all keystrokes at once.
 
 `chrome://flags/#glic-actor-incremental-typing`
-
----
-
-**Glic Chrome Status Icon Windows**
-
-Use an alt logo as glic OS status bar icon on Windows.
-
-`chrome://flags/#glic-chrome-status-icon-win`
 
 ---
 
