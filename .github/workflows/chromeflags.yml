@@ -9,7 +9,7 @@ on:
       - "test_chromeflags.py"
       - ".github/workflows/chromeflags.yml"
   schedule:
-    - cron: "17 */3 * * *"
+    - cron: "17 * * * *"
   workflow_dispatch:
 
 permissions:
